@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Task Manager</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="card">
+
+  <!-- Calendar -->
+  <div class="calendar">
+    <div class="calendar-header">
+      <button onclick="prevMonth()">◀</button>
+      <span id="monthYear"></span>
+      <button onclick="nextMonth()">▶</button>
+    </div>
+    <div class="calendar-days" id="calendarDays"></div>
+  </div>
+
+  <h2>Task List</h2>
+
+  <!-- Input -->
+  <div class="input-group">
+    <input type="text" id="taskInput" placeholder="Enter task">
+    <button onclick="addTask()">Add</button>
+  </div>
+
+  <!-- Table -->
+  <table>
+    <thead>
+      <tr>
+        <th>S.No</th>
+        <th>Task</th>
+        <th>Done</th>
+        <th>Action</th>
+      </tr>
+    </thead>
+    <tbody id="taskTable"></tbody>
+  </table>
+
+  <!-- Buttons -->
+  <button class="save-btn" onclick="saveTasks()">Save</button>
+  <button class="reset-btn" onclick="resetAll()">Reset All</button>
+
+  <!-- History -->
+  <div class="history">
+    <h3>All Days Tasks</h3>
+    <div id="historyContainer"></div>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

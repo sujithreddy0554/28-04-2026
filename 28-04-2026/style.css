@@ -1,0 +1,141 @@
+body {
+  font-family: Arial;
+  background: #5d7084;
+  display: flex;
+  justify-content: center;
+  padding: 30px;
+}
+
+/* Card */
+.card {
+  background: #9e9494a5;
+  padding: 20px;
+  border-radius: 10px;
+  width: 500px;
+  position: relative;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* Calendar */
+.calendar {
+  position: absolute;
+  left: -260px;
+  top: 10px;
+  width: 230px;
+  background: #fff;
+  border-radius: 10px;
+  padding: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.calendar-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.calendar-header button {
+  border: none;
+  background: #13decd;
+  color: white;
+  padding: 5px;
+  cursor: pointer;
+}
+
+.calendar-days {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  margin-top: 10px;
+  text-align: center;
+}
+
+.day {
+  padding: 8px;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+.day:hover {
+  background: #4263da;
+  color: white;
+}
+
+.selected {
+  background: green;
+  color: white;
+}
+
+/* Input */
+.input-group {
+  display: flex;
+}
+
+.input-group input {
+  flex: 1;
+  padding: 8px;
+}
+
+.input-group button {
+  padding: 8px;
+  background: #0281fff9;
+  color: white;
+  border: none;
+}
+
+/* Table */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+
+th, td {
+  border: 1px solid #ddd;
+  padding: 8px;
+  text-align: center;
+}
+
+th {
+  background: #265281c7;
+  color: white;
+}
+
+/* Buttons */
+.save-btn {
+  width: 100%;
+  margin-top: 10px;
+  padding: 10px;
+  background: green;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+.reset-btn {
+  width: 100%;
+  margin-top: 8px;
+  padding: 10px;
+  background: #dc3545;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+.delete-btn {
+  background: red;
+  color: white;
+  border: none;
+  padding: 5px;
+}
+
+/* History */
+.history {
+  margin-top: 20px;
+}
+
+.day-block {
+  background: #fafafa;
+  margin: 5px 0;
+  padding: 10px;
+  border-radius: 8px;
+}
